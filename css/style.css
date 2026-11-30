@@ -1,0 +1,158 @@
+:root{
+    --sfondo: #26282b;
+    --testo: #e6dcc0;
+    --testo-tenue: #858a58;
+    --carta: #e6dcc0;
+    --primario: #7bd88f;
+    --primario-chiaro: #4f9aa8;
+    --secondario: #7bd88f;
+    --acido: #b8231f;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+        font-family: "Courier New", monospace;
+    line-height: 1.5;
+    color: var(--testo);
+    background-color: var(--sfondo);
+
+background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.03) 0 2px,
+    transparent 2px 4px
+
+);
+overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* HEADER */ 
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    position: relative;
+    
+}
+h1{
+    font-family: "Geist Pixel", sans-serif;
+    font-weight: 400;
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    line-height: 1;
+    color: var(--primario);
+
+}
+
+.stella{
+    
+    position: absolute;
+    bottom: -30rem;
+    right: 5rem;
+    font-size: 23px;
+    margin: 0;
+    z-index: -1;
+    color:var(--carta);
+    transform-origin: top right;
+    transform:rotate(-20deg);
+    opacity: 0.5;
+}
+.cornice{
+    
+    position: absolute;
+    right: 20px;
+    top:0;
+    font-size: 30px;
+    margin: 0;
+    z-index: -1;
+    color:var(--carta);
+    opacity: 0.5;
+}
+.pin{
+    position: absolute;
+    top: 0;
+    right: 2rem;
+    font-size: 20px;
+    margin: 0;
+    z-index: 1;
+    color:var(--carta);
+}
+.stars{
+    position: absolute;
+
+    top: 3rem;
+    right: 5rem;
+    font-size: 20px;
+    margin: 0;
+    z-index: 1;
+    transform: rotate(-60deg);
+    color:var(--carta);
+}
+
+a{
+    color: var(--primario);
+}
+
+h2{
+    color: var(--primario);
+}
+h1 span{
+    display: block;
+    text-align: right;
+}
+figcaption{color: var(--testo-tenue);}
+a:hover{ color: var(--acido);}
+
+/* HOME */
+.home{
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.home aside{
+    flex: 1;
+}
+
+.home .centro{
+    flex: 2;
+}
+
+.home>section {
+    flex-basis: 100%;
+}
+.galleria{
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.galleria figure{
+    flex: 1;
+    min-width: 200px;
+    margin: 0; 
+}
+
+.box {
+    padding: 1.5rem;
+
+       
+}
+ .box h2 {
+    margin: -1.5rem -1.5rem 1rem;
+    padding: 0.4rem 1rem;
+    background-color: var(--primario);
+    color: var(--sfondo);
+}
+
